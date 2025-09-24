@@ -1,0 +1,161 @@
+:root {
+    --cor-fundo: beige;
+    --cor-texto: #333;
+    --cor-link: #0066cc;
+    --cor-link-hover: #004999;
+    --cor-borda: black;
+    --cor-borda-clara: #ccc;
+    --cor-header-bg: #ddd;
+    --cor-botao: black;
+    --cor-botao-hover: #555;
+
+    --fonte-padrao: Arial, sans-serif;
+    --radius: 5px;
+    --espacamento-padrao: 20px;
+    --largura-max: 100%;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-padrao);
+    margin: 0;
+    padding: var(--espacamento-padrao);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--espacamento-padrao);
+    width: var(--largura-max);
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: 3px solid var(--cor-borda);
+    margin-right: var(--espacamento-padrao);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.1);
+    box-shadow:
+        0 0 10px rgba(255, 165, 0, 0.6),
+        0 0 20px rgba(255, 165, 0, 0.5),
+        0 0 30px rgba(255, 140, 0, 0.4),
+        0 0 40px rgba(255, 120, 0, 0.3);
+}
+
+.titulo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.descricao {
+    text-align: justify;
+    margin-bottom: var(--espacamento-padrao);
+    width: var(--largura-max);
+}
+
+section {
+    margin-bottom: var(--espacamento-padrao);
+    width: var(--largura-max);
+}
+
+.contato h2,
+.redes-sociais h2,
+.formacoes h2,
+.cursos h2,
+.experiencia h2,
+.habilidades h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.tabela {
+    width: 100%;
+    max-width: 500px; 
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px; 
+    margin-bottom: 20px;
+}
+
+.tabela th,
+.tabela td {
+    border: 1px solid black;
+    padding: 6px 10px; 
+    text-align: left;
+}
+
+.tabela th {
+    background-color: #ddd;
+}
+
+.tabela a {
+    color: var(--cor-link);
+    text-decoration: none;
+}
+
+.tabela a:hover {
+    text-decoration: underline;
+}
+
+.experiencia ul,
+.habilidades ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+form {
+    margin-top: 20px;
+    max-width: 500px;
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: none; 
+}
+
+form label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fffef3; 
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+input[type="submit"] {
+    background-color: var(--cor-escura, black);
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background-color: #ff6600;
+}
